@@ -1,7 +1,0 @@
-{
-  "package": {
-    "initLoad": true,
-    "indexRouter": "/hfile/edit-log",
-    "registerRegex": "(\\/(private|public|pub))?\\/hfile\\/"
-  }
-}

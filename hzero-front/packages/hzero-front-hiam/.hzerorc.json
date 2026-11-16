@@ -1,7 +1,0 @@
-{
-  "package": {
-    "initLoad": true,
-    "indexRouter": "/hiam/permission-demo",
-    "registerRegex": "(\\/(private|public|pub))?\\/hiam\\/"
-  }
-}

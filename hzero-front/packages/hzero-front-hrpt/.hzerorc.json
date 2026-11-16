@@ -1,7 +1,0 @@
-{
-  "package": {
-    "initLoad": true,
-    "indexRouter": "/hrpt/data-set",
-    "registerRegex": "(\\/(private|public|pub))?\\/hrpt\\/"
-  }
-}

@@ -1,3 +1,0 @@
-org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
-org.hzero.core.HZeroRedisAutoConfiguration,\
-org.hzero.core.captcha.CaptchaAutoConfiguration

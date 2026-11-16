@@ -1,7 +1,0 @@
-{
-  "package": {
-    "initLoad": true,
-    "indexRouter": "/himp/template",
-    "registerRegex": "(\\/(private|public|pub))?\\/himp\\/"
-  }
-}

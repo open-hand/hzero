@@ -1,7 +1,0 @@
-{
-  "package": {
-    "initLoad": true,
-    "indexRouter": "/hpfm/card-manage",
-    "registerRegex": "(\\/(private|public|pub))?\\/hpfm\\/"
-  }
-}

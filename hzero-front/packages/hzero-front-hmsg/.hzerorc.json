@@ -1,7 +1,0 @@
-{
-  "package": {
-    "initLoad": true,
-    "indexRouter": "/hmsg/email",
-    "registerRegex": "(\\/(private|public|pub))?\\/hmsg\\/"
-  }
-}
